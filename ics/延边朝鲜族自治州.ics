@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 延边朝鲜族自治州
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008551@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:延边·国产动漫游戏小说文化展暨第六十三届理想
+ 乡动漫展
+LOCATION:丽山展览中心 · 延吉市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 551\n城市：延边朝鲜族自治州
+END:VEVENT
+BEGIN:VEVENT
+UID:1008571@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270213
+SUMMARY:延边·国产动漫游戏小说文化展暨第六十四届理想
+ 乡动漫展
+LOCATION:丽山展览中心 · 延吉市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 571\n城市：延边朝鲜族自治州
+END:VEVENT
+END:VCALENDAR

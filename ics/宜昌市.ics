@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 宜昌市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008251@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:宜昌·二次元兔子体验馆
+LOCATION:兰戈 RANGO SALOON · 西陵区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 251\n城市：宜昌市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008584@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:宜昌·二次元温泉泳池派对
+LOCATION:清江湾·青林明珠温泉 · 宜都市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 584\n城市：宜昌市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008581@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:宜昌·第十一届摸鱼动漫游戏嘉年华
+LOCATION:三峡双创中心 · 西陵区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 581\n城市：宜昌市
+END:VEVENT
+END:VCALENDAR

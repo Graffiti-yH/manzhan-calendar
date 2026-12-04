@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 嘉峪关市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008466@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:嘉峪关·第三届炽合国风动漫游戏展
+LOCATION:紫辰宴-礼宴中心 · 嘉峪关市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 466\n城市：嘉峪关市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008515@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:嘉峪关·橙核动漫新春嘉年华1.0
+LOCATION:嘉峪关开通大厦 · 嘉峪关市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 515\n城市：嘉峪关市
+END:VEVENT
+END:VCALENDAR

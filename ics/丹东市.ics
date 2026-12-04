@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 丹东市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008562@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:东港·解忧次元动漫游戏博览会
+LOCATION:鸿府宴会酒店 · 东港市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 562\n城市：丹东市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007427@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:丹东·优尼GO动漫展真人大富翁游园会
+LOCATION:新柳商业城 · 元宝区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 427\n城市：丹东市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007831@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:凤城·解忧次元动漫游戏博览会
+LOCATION:馨梦圆 · 凤城市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 831\n城市：丹东市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008565@show.bilibili.com
+DTSTAMP:20261204T230632Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:宽甸·解忧次元动漫游戏博览会
+LOCATION:宽甸德隆园酒店 · 宽甸满族自治县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 565\n城市：丹东市
+END:VEVENT
+END:VCALENDAR
