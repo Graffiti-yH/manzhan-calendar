@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 十堰市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008554@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:十堰·炎煌华夏动漫游戏元旦NewDay漫展
+LOCATION:一品天地艺术餐厅 · 茅箭区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 554\n城市：十堰市
+END:VEVENT
+END:VCALENDAR

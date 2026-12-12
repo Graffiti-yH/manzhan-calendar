@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 巴中市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1007455@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:巴中·“深空”动漫游戏嘉年华
+LOCATION:巴中名都国际饭店 · 巴州区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 455\n城市：巴中市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008809@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:恩阳·CL次元漫游记
+LOCATION:科普大视界A馆会议中心 · 恩阳区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 809\n城市：巴中市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008482@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:巴中·次元聚首UK04魔法季游园会
+LOCATION:万达广场(巴中容邦国际店) · 巴州区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 482\n城市：巴中市
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 黔东南苗族侗族自治州
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008704@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270202
+SUMMARY:凯里·第十五届·STF·新序启章·次元同赴
+LOCATION:凯里市古里淘街区 · 凯里市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 704\n城市：黔东南苗族侗族自治州
+END:VEVENT
+END:VCALENDAR

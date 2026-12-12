@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 长沙市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1007249@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:长沙·次元回响嘉年华
+LOCATION:长沙慕弈H酒店 · 开福区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 249\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008424@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:长沙·vocaloid同人only展2.0
+LOCATION:5200婚礼宴会中心(西中心广场店) · 岳麓区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 424\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008546@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:长沙·鸿花游燕云十六声同人only3.0
+LOCATION:谷谷岛 · 芙蓉区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 546\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008118@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:湖南·偶像大师同人ONLY
+LOCATION:长沙达丰空间（保利店） · 岳麓区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 118\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006518@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:长沙·第47届ACC动漫展
+LOCATION:长沙国际会展中心 · 长沙县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 518\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006538@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:长沙·第56届萌卡动漫展
+LOCATION:红星国际会展中心（长沙） · 雨花区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 538\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007980@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:长沙·潮汐动漫游戏节
+LOCATION:长沙国际会展中心 · 长沙县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 980\n城市：长沙市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007213@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:长沙·第一届文豪野犬同人only展
+LOCATION:麓枫酒店（长沙五一广场IFS国金中心店） · 芙蓉
+ 区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 213\n城市：长沙市
+END:VEVENT
+END:VCALENDAR

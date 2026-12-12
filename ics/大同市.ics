@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 大同市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008306@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:大同·霁界JG动漫游戏嘉年华
+LOCATION:熊猫庄园 · 平城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 306\n城市：大同市
+END:VEVENT
+END:VCALENDAR

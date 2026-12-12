@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 宜春市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008854@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:万载·馨缘动漫嘉年华
+LOCATION:万载天街 · 万载县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 854\n城市：宜春市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008630@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:宜丰·第12届浮光动漫游戏展·新年盛典
+LOCATION:宜丰大酒店 · 宜丰县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 630\n城市：宜春市
+END:VEVENT
+END:VCALENDAR

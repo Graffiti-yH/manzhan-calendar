@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 黑河市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008678@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:北安·1.1妙森动漫展
+LOCATION:澜鑫酒店 · 北安市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 678\n城市：黑河市
+END:VEVENT
+END:VCALENDAR

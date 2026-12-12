@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 昭通市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008741@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:镇雄·次元CAT动漫游戏展
+LOCATION:万福登宴会中心(观澜湖购物公园店) · 镇雄县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 741\n城市：昭通市
+END:VEVENT
+END:VCALENDAR

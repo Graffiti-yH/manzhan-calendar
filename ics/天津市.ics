@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 天津市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008003@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:天津·萌次元游戏动漫嘉年华8.0
+LOCATION:次元梦想空间 · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 003\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007214@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:天津·绮梦星游戏动漫展
+LOCATION:格乐利雅GALLERIA艺术中心(天津店) · 河北区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 214\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008864@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:天津·「好猫的圣诞袜里会有合成的歌谣」虚拟歌
+ 姬同人Only圣诞派对 by 猫斯拉呈现
+LOCATION:游声空间USound Space · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 864\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008555@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:天津·次元Word动漫展
+LOCATION:次元梦想空间 · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 555\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008265@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:天津·甜梦星球 游戏动漫嘉年华6.0
+LOCATION:次元梦想空间 · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 265\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006782@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:天津·ComicAurora综合同人展2.5-怀旧主题企划
+LOCATION:悦动广场 · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 782\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008419@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:天津·怀旧同人only展
+LOCATION:悦动广场 · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 419\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008579@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:天津·启明星·仙姝·国风同人only
+LOCATION:天津北境玫瑰婚礼艺术中心 · 河西区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 579\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007063@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:天津·NJ动漫游戏狂欢节
+LOCATION:天津国家会展中心 · 津南区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 063\n城市：天津市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008791@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:天津·ls·星露谷物语同人only8.0重启：重返鹈鹕镇
+LOCATION:嘉礼宴会艺术中心（天津店） · 南开区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 791\n城市：天津市
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 玉林市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1007750@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:陆川·第一届小小动漫展
+LOCATION:世客城 · 陆川县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 750\n城市：玉林市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008787@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:玉林·鬱VC·中文虚拟歌手同好会第一届动漫展
+LOCATION:千宜·宜程酒店(玉林十字街云天宫店) · 玉州区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 787\n城市：玉林市
+END:VEVENT
+END:VCALENDAR

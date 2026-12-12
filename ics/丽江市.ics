@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 丽江市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008718@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:丽江·klcp岁元双旦国风次元会
+LOCATION:阿丹阁大酒店（丽江古城店） · 古城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 718\n城市：丽江市
+END:VEVENT
+END:VCALENDAR

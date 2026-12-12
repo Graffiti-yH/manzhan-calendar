@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 贵阳市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1006794@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:贵阳·首届次元游戏漫筵之约 二次元游戏主题自助
+ 餐会
+LOCATION:明宇铂丽宴会艺术中心 · 南明区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 794\n城市：贵阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008452@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:贵阳·踏青节动漫嘉年华
+LOCATION:云岩万达广场 · 云岩区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 452\n城市：贵阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008384@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:贵阳·国风游戏节
+LOCATION:贵阳国际会议展览中心 · 观山湖区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 384\n城市：贵阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008410@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:贵阳·小蜜蜂动漫游戏嘉年华5.0
+LOCATION:多彩贵州风景眼文创园 · 南明区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 410\n城市：贵阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008243@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:贵阳·赛马娘同人Only 1st-向阳而生
+LOCATION:贵阳·幻花样 · 观山湖区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 243\n城市：贵阳市
+END:VEVENT
+END:VCALENDAR

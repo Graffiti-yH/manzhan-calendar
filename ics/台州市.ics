@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 台州市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1006778@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:台州·第十九届CCS动漫嘉年华
+LOCATION:台州国际博览中心 · 椒江区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 778\n城市：台州市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008760@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:椒江·CCAC动漫游戏嘉年华
+LOCATION:一鼎豪生大酒店 · 椒江区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 760\n城市：台州市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008507@show.bilibili.com
+DTSTAMP:20261212T080825Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:温岭·第八届CY漫启新春嘉年华
+LOCATION:温岭华美国际大酒店 · 温岭市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 507\n城市：台州市
+END:VEVENT
+END:VCALENDAR
