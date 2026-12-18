@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 恩施土家族苗族自治州
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008959@show.bilibili.com
+DTSTAMP:20261218T202726Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:恩施·元气山河国创动漫嘉年华3.0 —国创阵容，次
+ 元相聚，暖冬新馆，空调全天开启！
+LOCATION:金铂瑞国际酒店(恩施文化中心机场店) · 恩施市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 959\n城市：恩施土家族苗族自治州
+END:VEVENT
+END:VCALENDAR
