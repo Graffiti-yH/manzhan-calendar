@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 汕尾市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008708@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:海丰·次元动漫嘉年华2.0
+LOCATION:海丰嘉丰国际酒店 · 海丰县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 708\n城市：汕尾市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009178@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:汕尾·红狐新春动漫展6.0
+LOCATION:海珍城宴会中心 · 城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 178\n城市：汕尾市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008935@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:陆丰·末阳ACG动漫游戏展
+LOCATION:福朋喜来登酒店 · 陆丰市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 935\n城市：汕尾市
+END:VEVENT
+END:VCALENDAR

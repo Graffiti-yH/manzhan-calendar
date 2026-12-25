@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 玉溪市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008916@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:通海·晚风动漫嘉年华
+LOCATION:长虹宴会厅 · 通海县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 916\n城市：玉溪市
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 襄阳市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008028@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:襄阳·CU国风动漫展&超级生日烧烤派对
+LOCATION:月亮湾公园·你的世界亲子乐园露营地 · 樊城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 028\n城市：襄阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009026@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:襄阳·次元契约动漫游戏嘉年华
+LOCATION:景鸣酒店 · 樊城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 026\n城市：襄阳市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009303@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:襄阳·DREAM WORLD动漫游戏嘉年华-寒假特别季
+LOCATION:襄阳体育馆 · 樊城区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 303\n城市：襄阳市
+END:VEVENT
+END:VCALENDAR

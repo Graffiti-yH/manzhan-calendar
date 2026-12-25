@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 梧州市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1009313@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:梧州·幻空动漫嘉年华
+LOCATION:梧州兴悦酒店 · 长洲区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 313\n城市：梧州市
+END:VEVENT
+END:VCALENDAR

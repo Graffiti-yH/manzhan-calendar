@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 漯河市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1007466@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:漯河·Ace动漫游戏嘉年华
+LOCATION:云上花开宴会艺术中心 · 源汇区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 466\n城市：漯河市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008688@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:漯河·万事屋二次元面基嘉年华
+LOCATION:瓦舍茶馆·茶膳(漯河人民路店) · 源汇区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 688\n城市：漯河市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009177@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:漯河·万事屋第四十九届acg动漫展（吃席特别企划2.
+ 0）
+LOCATION:金沙港宴会中心 · 源汇区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 177\n城市：漯河市
+END:VEVENT
+END:VCALENDAR

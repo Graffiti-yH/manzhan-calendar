@@ -1,0 +1,190 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 武汉市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1006968@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:武汉·华中首届模型游戏展·次元终焉 MEGA
+LOCATION:武汉客厅中国文化博览中心 · 东西湖区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 968\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009127@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:武汉·二次元汤泉泳池派对
+LOCATION:武汉水之恋 · 江岸区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 127\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006892@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:武汉·原崩绝同人only2.0
+LOCATION:御鉴礼宴(竹叶山店) · 江岸区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 892\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006732@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:武汉·第十八届CGF动漫游戏节
+LOCATION:武汉中国光谷科技会展中心 · 洪山区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 732\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008707@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:武汉·萤火虫SP·签售会·走路摇、溟雨、锐殿、别
+ 吵吵、黄靖翔、乙帅、在下悟空是也
+LOCATION:武汉国际博览中心 · 汉阳区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 707\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007874@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:武汉·萤火虫动漫游戏嘉年华SP
+LOCATION:武汉国际博览中心 · 汉阳区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 874\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008048@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:武汉·境界同人only
+LOCATION:雾屿幻想Cafe&Drink 二次元咖啡厅 · 江汉区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 048\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008420@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:武汉·【江赴蔚蓝】蔚蓝档案同人ONLY
+LOCATION:维也纳酒店（武汉理工大学余家头地铁站店） · 
+ 武昌区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 420\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008585@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:武汉·年年有余明日方舟同人only 2.0
+LOCATION:御鉴礼宴(竹叶山店) · 江岸区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 585\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009063@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:武汉·次元蛋二游签售会
+LOCATION:Happy站台C馆 · 江汉区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 063\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007721@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:武汉·转生史莱姆同人only
+LOCATION:MJ GALLERY复古艺廊 · 江岸区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 721\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007675@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:武汉·第四届Dream Park 游戏动漫展 ·绮梦回响
+LOCATION:WS梦乐园(武商梦时代店) · 武昌区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 675\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009216@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:武汉·今楚日月城·国风动漫新春游园会
+LOCATION:东湖今楚·日月城 · 洪山区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 216\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008444@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270213
+SUMMARY:武汉 CPDD动漫游戏嘉年华 09
+LOCATION:新佳丽时尚广场 · 江汉区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 444\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007389@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:武汉·ACG次元幻想动漫嘉年华
+LOCATION:新佳丽时尚广场 · 江汉区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 389\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009312@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:武汉·梦初特摄同人only5.0
+LOCATION:元气幻界2082 · 武昌区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 312\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007484@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:武汉·永远的7日之都同人Only2.0-箱庭之外
+LOCATION:御鉴礼宴·徐东店 · 武昌区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 484\n城市：武汉市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007410@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:武汉·【绯弦序章】 鸣潮同人only sp
+LOCATION:threelive武汉店 · 洪山区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 410\n城市：武汉市
+END:VEVENT
+END:VCALENDAR

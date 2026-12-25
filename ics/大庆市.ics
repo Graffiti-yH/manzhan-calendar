@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 大庆市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008402@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:大庆·未来畅想元旦动漫游戏嘉年华
+LOCATION:大庆歌剧院 · 龙凤区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 402\n城市：大庆市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007414@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:大庆·无限次元偶像企划3.0
+LOCATION:摩可纳婚礼艺术中心 · 让胡路区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 414\n城市：大庆市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009028@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:大庆·OACG动漫游戏展3.0
+LOCATION:大庆国府湿地庄园 · 龙凤区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 028\n城市：大庆市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009223@show.bilibili.com
+DTSTAMP:20261225T211437Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:大庆·油漫DACG x 百湖游戏动漫节
+LOCATION:百湖影视会展中心 · 龙凤区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 223\n城市：大庆市
+END:VEVENT
+END:VCALENDAR
