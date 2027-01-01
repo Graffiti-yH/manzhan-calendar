@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 上海市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1008907@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270103
+SUMMARY:上海·次元星聚·田园跨年纪
+LOCATION:山阳田园度假村 · 金山区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 907\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007920@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:上海·第十八届ICG动漫游戏博览会
+LOCATION:诺瓦新空间 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 920\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008309@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:上海·终末地同人Only2.0·缘缘将芜胡不归
+LOCATION:巴黎春天（悦汇天山店） · 长宁区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 309\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006432@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:上海·明日方舟同人only兔游No.01
+LOCATION:虹桥品汇 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 432\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008117@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:上海·次元星聚·国风嘉年华
+LOCATION:国金3号综合展览馆 · 普陀区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 117\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1006739@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:上海·次元星聚·国风田园日-夕楼签售票（含门票
+ 权益）
+LOCATION:国金3号综合展览馆 · 普陀区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1006
+ 739\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008974@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:上海·赛马娘同人Only 4.5·SilverShoe&上海Hazard UMA Night 
+ 01
+LOCATION:环贸国际大厦 · 嘉定区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 974\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008307@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:上海·鸣潮only同人展3.0-菲比梦游啾拉里斯同人展
+LOCATION:虹桥品汇 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 307\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009179@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:上海·1.23上海jump同人only展
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 179\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009429@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:上海·云中秘境嘉年华同人ONLY展
+LOCATION:百联ZX造趣场 · 杨浦区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 429\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007866@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:上海·亨辛-特摄同人only
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 866\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009005@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:上海·寒假Cosplay动漫展
+LOCATION:上海月星环球港 · 普陀区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 005\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008487@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:上海·崩铁同人 only｜开拓：万界余兴
+LOCATION:虹桥品汇 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 487\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007807@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:上海·AXG动漫游戏嘉年华【1.24】
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 807\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1007809@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:上海·世界计划之25时nightcord见同人only × 朝比奈真
+ 冬 生贺Party
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1007
+ 809\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008802@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:上海·AXG元梦嘉年华【1月30日】第十届
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 802\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009064@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:上海·第三届梦幻星途动漫嘉年华
+LOCATION:上海环球港 · 普陀区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 064\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009430@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:上海·魔都踏青节动漫嘉年华漫展
+LOCATION:同心德必运动loft · 虹口区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 430\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009428@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:上海·RE:0从零开始异世界生活同人Only·蕾姆生日前
+ 夜
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 428\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008305@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:上海·星部落动漫嘉年华
+LOCATION:诺瓦城 · 闵行区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 305\n城市：上海市
+END:VEVENT
+BEGIN:VEVENT
+UID:1008485@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:上海·真火画人明日方舟同人only展
+LOCATION:交运智慧湾科创园25号楼 · 宝山区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1008
+ 485\n城市：上海市
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 萍乡市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1009349@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:萍乡·AU19新年国漫展
+LOCATION:萍乡市体育馆 · 安源区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 349\n城市：萍乡市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009392@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:萍乡·夏花FLower9动漫游戏展
+LOCATION:润达国际大酒店 · 安源区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 392\n城市：萍乡市
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 宿迁市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1009141@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:泗洪·第三届LY漫展
+LOCATION:繁华里宴会艺术中心 · 泗洪县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 141\n城市：宿迁市
+END:VEVENT
+END:VCALENDAR

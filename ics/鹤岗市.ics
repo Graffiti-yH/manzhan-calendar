@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 鹤岗市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1009385@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:绥滨·第五届·晓蠱动漫庆典
+LOCATION:宏越酒店 · 绥滨县
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 385\n城市：鹤岗市
+END:VEVENT
+END:VCALENDAR

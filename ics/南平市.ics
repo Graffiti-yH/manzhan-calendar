@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//manzhan-calendar//Bilibili Manzhan Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:B站漫展日历 · 南平市
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1009442@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:延平·第三届梦时空动漫游戏展
+LOCATION:闽北大饭店 · 延平区
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 442\n城市：南平市
+END:VEVENT
+BEGIN:VEVENT
+UID:1009468@show.bilibili.com
+DTSTAMP:20270101T220406Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:武夷山·第八届“四序盈福”动漫展（五周年）
+LOCATION:武夷香江茗苑 · 武夷山市
+DESCRIPTION:购票：https://show.bilibili.com/platform/detail.html?id=1009
+ 468\n城市：南平市
+END:VEVENT
+END:VCALENDAR
